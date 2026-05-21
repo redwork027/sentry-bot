@@ -10,7 +10,8 @@ from telegram.ext import (
 )
 
 # 🔑 PUT YOUR BOT TOKEN HERE
-TOKEN = "8704491412:AAF0BXpSYYM78RPf4stHOjA7NEDjqoLNsgc"
+import os
+TOKEN = os.getenv("TOKEN")
 
 # Logging
 logging.basicConfig(level=logging.INFO)
